@@ -1,0 +1,5 @@
+# Optional: install real LangGraph to switch from built-in compat engine to langgraph.
+# The project runs completely without external packages on Python 3.10+.
+langgraph>=0.2.0
+langchain-core>=0.3.0
+pytest>=8.0.0

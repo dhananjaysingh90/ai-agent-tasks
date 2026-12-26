@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "knowledge-tasks": {
+      "command": "python",
+      "args": ["-m", "mcp_server.server", "--db", "workspace.db", "--seed"],
+      "cwd": "/ABSOLUTE/PATH/TO/03-mcp-server"
+    }
+  }
+}

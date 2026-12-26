@@ -1,0 +1,4 @@
+# Core runtime uses only the Python 3.10+ standard library.
+# Optional packages for development and live extensions:
+pytest>=8.0.0
+python-dotenv>=1.0.0

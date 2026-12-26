@@ -1,0 +1,130 @@
+{
+  "question": "How does RAG compare to fine-tuning for enterprise LLMs?",
+  "mode": "offline",
+  "answer": "Retrieval-Augmented Generation (RAG) is strongly preferred over fine-tuning when source facts change frequently, when permissions vary by user, or when strict inline source attribution is mandatory [1]. Unlike RAG, fine-tuning lowers prompt token cost and eliminates external retrieval hops at inference time [2]. Leading production architectures combine both: fine-tuning for style and tool-calling reliability while using RAG for grounded, auditable knowledge [2]. RAG also measurably reduces fabrication rates on long-tail factual queries because the generator is conditioned on verbatim evidence passages [1].",
+  "sources": [
+    {
+      "id": "doc-rag-01",
+      "title": "RAG vs Fine-Tuning in Enterprise Systems",
+      "url": "https://research.example.org/rag-vs-finetuning",
+      "publisher": "Applied AI Review",
+      "date": "2026-02-14",
+      "snippet": "Retrieval-Augmented Generation (RAG) is strongly preferred over fine-tuning when source facts change frequently, when permissions vary by user, or when strict inline source attribution is mandatory.",
+      "content": "Retrieval-Augmented Generation (RAG) is strongly preferred over fine-tuning when source facts change frequently, when permissions vary by user, or when strict inline source attribution is mandatory. By keeping knowledge inside an external index, teams can update or revoke documents in seconds without retraining model weights. RAG also measurably reduces fabrication rates on long-tail factual queries because the generator is conditioned on verbatim evidence passages. However, RAG introduces retrieval latency and fails if chunking or ranking misses the relevant passage. Hybrid retrieval combining BM25 lexical matching with dense embeddings consistently outperforms either method alone on technical corpora.",
+      "score": 7.9922,
+      "citation_index": 1
+    },
+    {
+      "id": "doc-rag-02",
+      "title": "When Fine-Tuning Outperforms Retrieval",
+      "url": "https://research.example.org/fine-tuning-guide",
+      "publisher": "Systems ML Journal",
+      "date": "2026-01-22",
+      "snippet": "Unlike RAG, fine-tuning lowers prompt token cost and eliminates external retrieval hops at inference time.",
+      "content": "Fine-tuning excels at teaching an LLM consistent tone, compact output schemas, domain-specific vocabulary, and specialized reasoning patterns across stable task distributions. Unlike RAG, fine-tuning lowers prompt token cost and eliminates external retrieval hops at inference time. Fine-tuning is a poor mechanism for storing rapidly changing facts or guaranteeing verbatim citations because memorized weights cannot natively link back to authoritative documents. Leading production architectures combine both: fine-tuning for style and tool-calling reliability while using RAG for grounded, auditable knowledge.",
+      "score": 5.1333,
+      "citation_index": 2
+    }
+  ],
+  "queries_used": [
+    "How does RAG compare to fine-tuning for enterprise LLMs",
+    "rag",
+    "fine-tuning enterprise llms"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool_name": "local_bm25_search",
+      "arguments": {
+        "query": "How does RAG compare to fine-tuning for enterprise LLMs",
+        "top_k": 4
+      },
+      "summary": "Retrieved 2 candidate sources",
+      "result_count": 2,
+      "latency_ms": 2.23,
+      "error": null
+    },
+    {
+      "step": 2,
+      "tool_name": "local_bm25_search",
+      "arguments": {
+        "query": "rag",
+        "top_k": 4
+      },
+      "summary": "Retrieved 2 candidate sources",
+      "result_count": 2,
+      "latency_ms": 0.62,
+      "error": null
+    },
+    {
+      "step": 3,
+      "tool_name": "local_bm25_search",
+      "arguments": {
+        "query": "fine-tuning enterprise llms",
+        "top_k": 4
+      },
+      "summary": "Retrieved 2 candidate sources",
+      "result_count": 2,
+      "latency_ms": 0.54,
+      "error": null
+    },
+    {
+      "step": 4,
+      "tool_name": "verify_citations",
+      "arguments": {
+        "source_count": 2
+      },
+      "summary": "Valid 4/4, mean_grounding=1.00",
+      "result_count": 4,
+      "latency_ms": 0.88,
+      "error": null
+    }
+  ],
+  "verification": {
+    "total_citations_used": 4,
+    "valid_citations": 4,
+    "invalid_indices": [],
+    "uncited_sentences": [],
+    "mean_grounding_score": 1.0,
+    "checks": [
+      {
+        "sentence": "Retrieval-Augmented Generation (RAG) is strongly preferred over fine-tuning when source facts change frequently, when permissions vary by user, or when strict inline source attribution is mandatory [1].",
+        "citation_indices": [
+          1
+        ],
+        "invalid_indices": [],
+        "grounding_score": 1.0,
+        "is_supported": true
+      },
+      {
+        "sentence": "Unlike RAG, fine-tuning lowers prompt token cost and eliminates external retrieval hops at inference time [2].",
+        "citation_indices": [
+          2
+        ],
+        "invalid_indices": [],
+        "grounding_score": 1.0,
+        "is_supported": true
+      },
+      {
+        "sentence": "Leading production architectures combine both: fine-tuning for style and tool-calling reliability while using RAG for grounded, auditable knowledge [2].",
+        "citation_indices": [
+          2
+        ],
+        "invalid_indices": [],
+        "grounding_score": 1.0,
+        "is_supported": true
+      },
+      {
+        "sentence": "RAG also measurably reduces fabrication rates on long-tail factual queries because the generator is conditioned on verbatim evidence passages [1].",
+        "citation_indices": [
+          1
+        ],
+        "invalid_indices": [],
+        "grounding_score": 1.0,
+        "is_supported": true
+      }
+    ]
+  },
+  "total_latency_ms": 5.43,
+  "confidence": "high"
+}

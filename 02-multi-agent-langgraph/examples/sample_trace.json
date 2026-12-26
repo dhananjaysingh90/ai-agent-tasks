@@ -1,0 +1,195 @@
+{
+  "state": {
+    "task": "Design a rollout plan for an AI customer support copilot",
+    "max_revisions": 2,
+    "audience": "Engineering & Product Leadership",
+    "plan": [
+      "Clarify scope, goals, and success criteria for: Design a rollout plan for an AI customer support copilot",
+      "Collect architectural patterns, trade-offs, and key risks",
+      "Draft a phased deliverable with concrete owners and metrics",
+      "Review draft against completeness, clarity, and risk-mitigation rubric",
+      "Finalize polished executive-ready document with launch checklist"
+    ],
+    "subtasks": [
+      {
+        "id": "T1",
+        "owner": "researcher",
+        "goal": "Gather domain evidence and risks"
+      },
+      {
+        "id": "T2",
+        "owner": "writer",
+        "goal": "Draft structured plan and milestones"
+      },
+      {
+        "id": "T3",
+        "owner": "reviewer",
+        "goal": "Score draft and request targeted fixes"
+      },
+      {
+        "id": "T4",
+        "owner": "editor",
+        "goal": "Produce final summary and checklist"
+      }
+    ],
+    "research_notes": [
+      "Start with a narrow pilot cohort and measurable exit criteria before broad rollout.",
+      "Define explicit ownership, observability dashboards, and automated rollback triggers.",
+      "Separate core domain logic from provider-specific integrations via clean interfaces.",
+      "Keep human-in-the-loop escalation paths for low-confidence or sensitive actions."
+    ],
+    "risks": [
+      "Silent quality regressions when prompts, tools, or upstream models change.",
+      "Scope creep caused by unclear acceptance criteria across stakeholder teams.",
+      "Operational surprises from unmonitored latency spikes, cost drift, or rate limits.",
+      "Over-automation eroding customer trust on edge-case billing or policy issues."
+    ],
+    "draft": "# Design a rollout plan for an AI customer support copilot\n\n## Objective\nDeliver a reliable, measurable, and auditable solution for: **Design a rollout plan for an AI customer support copilot**.\n\n## Execution Plan\n- Clarify scope, goals, and success criteria for: Design a rollout plan for an AI customer support copilot\n- Collect architectural patterns, trade-offs, and key risks\n- Draft a phased deliverable with concrete owners and metrics\n- Review draft against completeness, clarity, and risk-mitigation rubric\n- Finalize polished executive-ready document with launch checklist\n\n## Evidence & Design Choices\n- Start with a narrow pilot cohort and measurable exit criteria before broad rollout.\n- Define explicit ownership, observability dashboards, and automated rollback triggers.\n- Separate core domain logic from provider-specific integrations via clean interfaces.\n- Keep human-in-the-loop escalation paths for low-confidence or sensitive actions.\n\n## Risks & Mitigations\n- **Risk:** Silent quality regressions when prompts, tools, or upstream models change.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n- **Risk:** Scope creep caused by unclear acceptance criteria across stakeholder teams.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n- **Risk:** Operational surprises from unmonitored latency spikes, cost drift, or rate limits.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n- **Risk:** Over-automation eroding customer trust on edge-case billing or policy issues.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n\n## Success Metrics & Rollout Gates\n- Task completion / acceptance rate >= 95% on golden test cases.\n- Zero unresolved high-severity security or policy findings.\n- p95 latency and cost per run within agreed service budget.\n- Post-pilot retrospective completed with go/no-go sign-off.",
+    "revision_count": 2,
+    "review_score": 1.0,
+    "review_passed": true,
+    "review_feedback": [],
+    "rubric_breakdown": {
+      "structure": 1.0,
+      "evidence_grounding": 1.0,
+      "risk_mitigation": 1.0,
+      "actionability": 1.0
+    },
+    "final_output": "# Design a rollout plan for an AI customer support copilot\n\n## Objective\nDeliver a reliable, measurable, and auditable solution for: **Design a rollout plan for an AI customer support copilot**.\n\n## Execution Plan\n- Clarify scope, goals, and success criteria for: Design a rollout plan for an AI customer support copilot\n- Collect architectural patterns, trade-offs, and key risks\n- Draft a phased deliverable with concrete owners and metrics\n- Review draft against completeness, clarity, and risk-mitigation rubric\n- Finalize polished executive-ready document with launch checklist\n\n## Evidence & Design Choices\n- Start with a narrow pilot cohort and measurable exit criteria before broad rollout.\n- Define explicit ownership, observability dashboards, and automated rollback triggers.\n- Separate core domain logic from provider-specific integrations via clean interfaces.\n- Keep human-in-the-loop escalation paths for low-confidence or sensitive actions.\n\n## Risks & Mitigations\n- **Risk:** Silent quality regressions when prompts, tools, or upstream models change.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n- **Risk:** Scope creep caused by unclear acceptance criteria across stakeholder teams.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n- **Risk:** Operational surprises from unmonitored latency spikes, cost drift, or rate limits.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n- **Risk:** Over-automation eroding customer trust on edge-case billing or policy issues.  \n  **Mitigation:** Add automated gate, owner sign-off, and fallback path.\n\n## Success Metrics & Rollout Gates\n- Task completion / acceptance rate >= 95% on golden test cases.\n- Zero unresolved high-severity security or policy findings.\n- p95 latency and cost per run within agreed service budget.\n- Post-pilot retrospective completed with go/no-go sign-off.\n\n---\n\n## Editorial Sign-Off & Launch Checklist\n- **QA Status:** Approved by QA (score `1.00`, revisions `2`)\n- [ ] Stakeholders reviewed objective, plan, and risk mitigations.\n- [ ] Observability dashboards and alert thresholds verified.\n- [ ] Pilot cohort selected with rollback procedure tested.",
+    "engine": "builtin",
+    "handoffs": [
+      {
+        "step": 1,
+        "agent": "planner",
+        "summary": "Decomposed task into 5 steps and 4 specialist subtasks",
+        "latency_ms": 0.01,
+        "timestamp": "2026-12-26T04:49:47+00:00"
+      },
+      {
+        "step": 2,
+        "agent": "researcher",
+        "summary": "Produced 4 evidence notes and 4 risk items",
+        "latency_ms": 0.02,
+        "timestamp": "2026-12-26T04:49:47+00:00"
+      },
+      {
+        "step": 3,
+        "agent": "writer",
+        "summary": "Wrote initial draft (rev 1, 135 words)",
+        "latency_ms": 0.06,
+        "timestamp": "2026-12-26T04:49:47+00:00"
+      },
+      {
+        "step": 4,
+        "agent": "reviewer",
+        "summary": "QA score=0.64 -> REVISE (2 items)",
+        "latency_ms": 0.03,
+        "timestamp": "2026-12-26T04:49:47+00:00"
+      },
+      {
+        "step": 5,
+        "agent": "writer",
+        "summary": "Revised draft (rev 2) addressing 2 QA items",
+        "latency_ms": 0.02,
+        "timestamp": "2026-12-26T04:49:47+00:00"
+      },
+      {
+        "step": 6,
+        "agent": "reviewer",
+        "summary": "QA score=1.00 -> APPROVED",
+        "latency_ms": 0.03,
+        "timestamp": "2026-12-26T04:49:47+00:00"
+      },
+      {
+        "step": 7,
+        "agent": "editor",
+        "summary": "Polished final deliverable (Approved by QA, 316 words)",
+        "latency_ms": 0.06,
+        "timestamp": "2026-12-26T04:49:47+00:00"
+      }
+    ],
+    "metadata": {}
+  },
+  "checkpoints": [
+    {
+      "step": 1,
+      "node": "planner",
+      "keys_updated": [
+        "handoffs",
+        "plan",
+        "subtasks"
+      ],
+      "revision_count": 0,
+      "review_score": 0.0
+    },
+    {
+      "step": 2,
+      "node": "researcher",
+      "keys_updated": [
+        "handoffs",
+        "research_notes",
+        "risks"
+      ],
+      "revision_count": 0,
+      "review_score": 0.0
+    },
+    {
+      "step": 3,
+      "node": "writer",
+      "keys_updated": [
+        "draft",
+        "handoffs",
+        "revision_count"
+      ],
+      "revision_count": 1,
+      "review_score": 0.0
+    },
+    {
+      "step": 4,
+      "node": "reviewer",
+      "keys_updated": [
+        "handoffs",
+        "review_feedback",
+        "review_passed",
+        "review_score",
+        "rubric_breakdown"
+      ],
+      "revision_count": 1,
+      "review_score": 0.637
+    },
+    {
+      "step": 5,
+      "node": "writer",
+      "keys_updated": [
+        "draft",
+        "handoffs",
+        "revision_count"
+      ],
+      "revision_count": 2,
+      "review_score": 0.637
+    },
+    {
+      "step": 6,
+      "node": "reviewer",
+      "keys_updated": [
+        "handoffs",
+        "review_feedback",
+        "review_passed",
+        "review_score",
+        "rubric_breakdown"
+      ],
+      "revision_count": 2,
+      "review_score": 1.0
+    },
+    {
+      "step": 7,
+      "node": "editor",
+      "keys_updated": [
+        "final_output",
+        "handoffs"
+      ],
+      "revision_count": 2,
+      "review_score": 1.0
+    }
+  ]
+}

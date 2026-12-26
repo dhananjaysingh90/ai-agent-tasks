@@ -1,0 +1,62 @@
+﻿1. initialize -> {"name": "knowledge-tasks-mcp", "version": "1.0.0"}
+2. tools/list -> 8 tools: kb_create_note, kb_search_notes, kb_get_note, kb_delete_note, task_create, task_list, task_update_status, workspace_summary
+3. tools/call(kb_search_notes) -> [
+  {
+    "id": 1,
+    "title": "MCP Security Baseline",
+    "body": "Validate all tool arguments with strict JSON Schema, use parameterized SQL, and write diagnostics strictly to stderr on stdio transports.",
+    "tags": [
+      "mcp",
+      "security"
+    ],
+    "created_at": "2026-12-26T04:49:48+00:00"
+  }
+]
+4. tools/call(task_create) -> {
+  "id": 4,
+  "title": "Ship MCP server to production",
+  "status": "open",
+  "priority": "high",
+  "due_date": null,
+  "note_id": null,
+  "created_at": "2026-12-26T04:49:48+00:00"
+}
+5. resources/read(kb://stats/overview) -> {
+  "total_notes": 3,
+  "total_tasks": 4,
+  "tasks_by_status": {
+    "open": 4,
+    "in_progress": 0,
+    "done": 0
+  },
+  "active_tasks_by_priority": {
+    "high": 2,
+    "low": 1,
+    "medium": 1
+  },
+  "overdue_task_count": 0,
+  "top_tags": [
+    {
+      "tag": "architecture",
+      "count": 1
+    },
+    {
+      "tag": "langgraph",
+      "count": 1
+    },
+    {
+      "tag": "agents",
+      "count": 1
+    },
+    {
+      "tag": "evaluation",
+      "count": 1
+    },
+    {
+      "tag": "mcp",
+      "count": 1
+    }
+  ],
+  "fts5_enabled": true
+}
+6. prompts/get(daily_standup) -> Standup grounded in current workspace tasks.

@@ -1,0 +1,3 @@
+# Pure Python 3.10+ stdlib is used at runtime (zero required dependencies).
+# Optional packages for development:
+pytest>=8.0.0
